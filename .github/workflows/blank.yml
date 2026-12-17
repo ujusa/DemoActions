@@ -1,0 +1,11 @@
+name: First-Pipeline
+
+on: [push] # multiple event triggers can be there .
+
+jobs:
+  directory_check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: list-everything   
+        run: ls -la
+        
