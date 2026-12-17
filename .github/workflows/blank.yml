@@ -8,4 +8,8 @@ jobs:
     steps:
       - name: list-everything   
         run: ls -la
+      - name: create-file
+        run: echo "hello" >> hello.txt
+      - name: list-everything   
+        run: ls -la
         
