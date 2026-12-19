@@ -4,7 +4,7 @@ on: [push] # multiple event triggers can be there .
 
 jobs:
   directory_check:
-    runs-on: ubuntu-latest
+    runs-on: aws
     steps:
       - name: list-everything   
         run: ls -la
@@ -12,4 +12,4 @@ jobs:
         run: echo "hello" >> hello.txt
       - name: list-everything   
         run: ls -la
-        
+
